@@ -1,0 +1,6 @@
+{
+  "name": "Life OS",
+  "description": "An advanced personal AI operating system with specialized agents for Learning, Career, Finance, Health, and Goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
